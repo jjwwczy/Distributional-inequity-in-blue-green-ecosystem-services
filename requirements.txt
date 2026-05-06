@@ -1,0 +1,16 @@
+pandas
+geopandas
+rasterio
+shapely
+numpy
+scipy
+scikit-learn
+pysal
+mgwr
+access
+pykrige
+matplotlib
+seaborn
+jupyter
+pylandstats
+rasterstats
